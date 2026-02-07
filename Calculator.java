@@ -31,8 +31,9 @@ class Main {
 
         int result2 = cal.add(sq1, sq2);     // (4+7)^2 + (8+3)^2
 
-        System.out.println("(3 * 4 + 5 * 7)^2 = " + result1);
-        System.out.println("(4 + 7)^2 + (8 + 3)^2 = " + result2);
+        System.out.println("(3 * 4 + 5 * 7)^2 = " + result1); // Print Result 1
+        System.out.println("(4 + 7)^2 + (8 + 3)^2 = " + result2);   // Print Result 2
+        
     }
 }
 
